@@ -1,0 +1,256 @@
+experiment:
+  name: Effect of [redacted] and interferon on solid tumour cell lines
+  short name: Lexogen_May20
+  project: [redacted]
+  contact person: AS
+  date: 2020-05-01
+  sequencing: QuantSeq 3' mRNA-seq
+  provider: Lexogen
+  Dotmatics reference: null
+materials:
+  CALU6: cell line
+  CAOV3: cell line
+  NCIH1048: cell line
+  NCIH1975: cell line
+treatments:
+  INH1:
+    inhibitor:
+      target gene: [redacted]
+      dose: 0.5 uM
+      Dotmatics reference: [redacted]
+      time point: 48 h
+  INH2:
+    inhibitor:
+      target gene: [redacted]
+      dose: 0.5 uM
+      Dotmatics reference: [redacted]
+      time point: 48 h
+  IFN:
+    untargeted:
+      name: interferon
+      time point: 48 h
+  DMSO:
+    untargeted:
+      time point: 48 h
+conditions:
+  # CALU6:
+  CALU6_DMSO:
+    material: CALU6
+    treatments: DMSO
+    samples:
+      Rep1: 25_TTTATG_01_ATGGCG_S72_R1_001
+      Rep2: 26_AACGCC_02_TAAAAT_S3_R1_001
+      Rep3: 27_CAAGCA_03_CGTTGC_S27_R1_001
+  CALU6_INH1:
+    material: CALU6
+    treatments: INH1
+    samples:
+      Rep1: 31_ACCTAC_07_AATGCT_S13_R1_001
+      Rep2: 32_CGAAGG_08_TCATAG_S36_R1_001
+      Rep3: 33_AGATAG_09_GGCGCT_S18_R1_001
+  CALU6_INH2:
+    material: CALU6
+    treatments: INH2
+    samples:
+      Rep1: 37_TGGCGA_13_GGTCAT_S68_R1_001
+      Rep2: 38_ACCGTG_14_TATCAG_S12_R1_001
+      Rep3: 39_CAACAG_15_CCGTGA_S26_R1_001
+  CALU6_IFN:
+    material: CALU6
+    treatments: IFN, DMSO
+    samples:
+      Rep1: 28_GCTCGA_04_GCCCTA_S55_R1_001
+      Rep2: 29_GCGAAT_05_CGGCTA_S53_R1_001
+      Rep3: 30_TGGATT_06_GTCAGC_S67_R1_001
+  CALU6_IFN_INH1:
+    material: CALU6
+    treatments: IFN, INH1
+    samples:
+      Rep1: 34_TTGGTA_10_ATGTGC_S71_R1_001.fastq.gz
+      Rep2: 35_GTTACC_11_TACGCG_S61_R1_001.fastq.gz
+      Rep3: 36_CGCAAC_12_ATAATC_S38_R1_001.fastq.gz
+  CALU6_IFN_INH2:
+    material: CALU6
+    treatments: IFN, INH2
+    samples:
+      Rep1: 40_GATTGT_16_CCAATA_S49_R1_001
+      Rep2: 41_CTCTCG_17_CAATTC_S44_R1_001
+      Rep3: 42_TGACAC_18_CGGAAT_S65_R1_001
+  # CAOV3:
+  CAOV3_DMSO:
+    material: CAOV3
+    treatments: DMSO
+    samples:
+      Rep1: 79_CATCTA_55_CGCCAG_S32_R1_001
+      Rep2: 80_AACAAG_56_TTTGGC_S1_R1_001
+      Rep3: 81_GCAGCC_57_TCTGAT_S50_R1_001
+  CAOV3_INH1:
+    material: CAOV3
+    treatments: INH1
+    samples:
+      Rep1: 85_CTCATA_61_TGGTTC_S42_R1_001
+      Rep2: 86_CCGACC_62_AAATCG_S34_R1_001
+      Rep3: 87_GGCCAA_63_GTGCGA_S56_R1_001
+  CAOV3_INH2:
+    material: CAOV3
+    treatments: INH2
+    samples:
+      Rep1: 91_GCGCTG_67_TGCTAT_S54_R1_001
+      Rep2: 92_GAACCT_68_GTCCCG_S45_R1_001
+      Rep3: 93_TTCGAG_69_CTTACA_S70_R1_001
+  CAOV3_IFN:
+    material: CAOV3
+    treatments: IFN, DMSO
+    samples:
+      Rep1: 82_ACTCTT_58_CACCGA_S15_R1_001
+      Rep2: 83_TGCTAT_59_GCAGCG_S66_R1_001
+      Rep3: 84_AAGTGG_60_AATTGA_S6_R1_001
+  CAOV3_IFN_INH1:
+    material: CAOV3
+    treatments: IFN, INH1
+    samples:
+      Rep1: 88_AGACCA_64_CGCATC_S17_R1_001
+      Rep2: 89_CGCGGA_65_AAGAAG_S40_R1_001
+      Rep3: 90_CCTGCT_66_TCAGTC_S35_R1_001
+  CAOV3_IFN_INH2:
+    material: CAOV3
+    treatments: IFN, INH2
+    samples:
+      Rep1: 94_AGAATC_70_ACTAGC_S16_R1_001
+      Rep2: 95_AGGCAT_71_TTAGCT_S19_R1_001
+      Rep3: 96_ACACGC_72_CATGTA_S10_R1_001
+  # NCIH1048:
+  NCIH1048_DMSO:
+    material: NCIH1048
+    treatments: DMSO
+    samples:
+      Rep1: 43_AAGACA_19_GCGCAG_S4_R1_001
+      Rep2: 44_ACAGAT_20_TTTTCG_S11_R1_001
+      Rep3: 45_TAGGCT_21_ACACGA_S62_R1_001
+  NCIH1048_INH1:
+    material: NCIH1048
+    treatments: INH1
+    samples:
+      Rep1: 49_GTGCCA_25_GGACTC_S60_R1_001
+      Rep2: 50_TCGAGG_26_TAGTCT_S63_R1_001
+      Rep3: 51_CACTAA_27_ATTAAT_S29_R1_001
+  NCIH1048_INH2:
+    material: NCIH1048
+    treatments: INH2
+    samples:
+      Rep1: 55_ACAACG_31_CTAAGG_S9_R1_001
+      Rep2: 56_ATATCC_32_GGGTCG_S23_R1_001
+      Rep3: 57_AGTACT_33_CCACAT_S20_R1_001
+  NCIH1048_IFN:
+    material: NCIH1048
+    treatments: IFN, DMSO
+    samples:
+      Rep1: 46_CTCCAT_22_TGTACT_S43_R1_001
+      Rep2: 47_GCATGG_23_GACGTC_S51_R1_001
+      Rep3: 48_AATAGC_24_ATCGGA_S7_R1_001
+  NCIH1048_IFN_INH1:
+    material: NCIH1048
+    treatments: IFN, INH1
+    samples:
+      Rep1: 52_GGTATA_28_TAGGGA_S57_R1_001
+      Rep2: 53_CGCCTG_29_ACCGAG_S39_R1_001
+      Rep3: 54_AATGAA_30_CCTCTC_S8_R1_001
+  NCIH1048_IFN_INH2:
+    material: NCIH1048
+    treatments: IFN, INH2
+    samples:
+      Rep1: 58_ATAAGA_34_GTTGAG_S22_R1_001
+      Rep2: 59_GGTGAG_35_AGGAGA_S58_R1_001
+      Rep3: 60_TTCCGC_36_CAGCCG_S69_R1_001
+  # NCIH1975:
+  NCIH1975_DMSO:
+    material: NCIH1975
+    treatments: DMSO
+    samples:
+      Rep1: 61_GAAGTG_37_AAAGGC_S46_R1_001
+      Rep2: 62_CAATGC_38_TGCGTA_S28_R1_001
+      Rep3: 63_ACGTCT_39_TATATC_S14_R1_001
+  NCIH1975_INH1:
+    material: NCIH1975
+    treatments: INH1
+    samples:
+      Rep1: 67_TCGTTC_43_CTCGAT_S64_R1_001
+      Rep2: 68_CCAATT_44_AGTGTC_S33_R1_001
+      Rep3: 69_AGTTGA_45_GATACG_S21_R1_001
+  NCIH1975_INH2:
+    material: NCIH1975
+    treatments: INH2
+    samples:
+      Rep1: 73_GACATC_49_GGCTGA_S47_R1_001
+      Rep2: 74_CGATCT_50_GTTTTC_S37_R1_001
+      Rep3: 75_CGTCGC_51_ACGGTA_S41_R1_001
+  NCIH1975_IFN:
+    material: NCIH1975
+    treatments: IFN, DMSO
+    samples:
+      Rep1: 64_CAGGAC_40_GCTTCT_S31_R1_001
+      Rep2: 65_AAGCTC_41_TTATGA_S5_R1_001
+      Rep3: 66_GACGAT_42_CCCTCG_S48_R1_001
+  NCIH1975_IFN_INH1:
+    material: NCIH1975
+    treatments: IFN, INH1
+    samples:
+      Rep1: 70_AACCGA_46_GAGTTA_S2_R1_001
+      Rep2: 71_CAGATG_47_AGTTAG_S30_R1_001
+      Rep3: 72_GTAGAA_48_TCGCGC_S59_R1_001
+  NCIH1975_IFN_INH2:
+    material: NCIH1975
+    treatments: IFN, INH2
+    samples:
+      Rep1: 76_ATGGCG_52_CACACT_S24_R1_001
+      Rep2: 77_ATTGGT_53_GGAAAG_S25_R1_001
+      Rep3: 78_GCCACA_54_AGGCCT_S52_R1_001
+comparisons:
+  # CALU6 (compounds):
+  - treatment: CALU6_INH1
+    control: CALU6_DMSO
+  - treatment: CALU6_INH2
+    control: CALU6_DMSO
+  - treatment: CALU6_IFN_INH1
+    control: CALU6_IFN
+  - treatment: CALU6_IFN_INH2
+    control: CALU6_IFN
+  # CALU6 (interferon):
+  - treatment: CALU6_IFN
+    control: CALU6_DMSO
+  # CAOV3 (compounds):
+  - treatment: CAOV3_INH1
+    control: CAOV3_DMSO
+  - treatment: CAOV3_INH2
+    control: CAOV3_DMSO
+  - treatment: CAOV3_IFN_INH1
+    control: CAOV3_IFN
+  - treatment: CAOV3_IFN_INH2
+    control: CAOV3_IFN
+  # CAOV3 (interferon):
+  - treatment: CAOV3_IFN
+    control: CAOV3_DMSO
+  # NCIH1048 (compounds):
+  - treatment: NCIH1048_INH1
+    control: NCIH1048_DMSO
+  - treatment: NCIH1048_INH2
+    control: NCIH1048_DMSO
+  - treatment: NCIH1048_IFN_INH1
+    control: NCIH1048_IFN
+  - treatment: NCIH1048_IFN_INH2
+    control: NCIH1048_IFN
+  # NCIH1048 (interferon):
+  - treatment: NCIH1048_IFN
+    control: NCIH1048_DMSO
+  # NCIH1975 (compounds):
+  - treatment: NCIH1975_INH1
+    control: NCIH1975_DMSO
+  - treatment: NCIH1975_INH2
+    control: NCIH1975_DMSO
+  - treatment: NCIH1975_IFN_INH1
+    control: NCIH1975_IFN
+  - treatment: NCIH1975_IFN_INH2
+    control: NCIH1975_IFN
+  # NCIH1975 (interferon):
+  - treatment: NCIH1975_IFN
+    control: NCIH1975_DMSO

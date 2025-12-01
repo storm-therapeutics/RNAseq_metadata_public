@@ -1,0 +1,118 @@
+experiment:
+  name: Comparison of TUT4/7 k.o. cell lines to wild-types
+  short name: TUT4-7_CRISPR
+  project: TUT4/7
+  contact person: AS
+  collaborator: RM
+  date: 2021-02-01
+  sequencing: ???
+  provider: ???
+  Dotmatics reference: null
+materials:
+  DU145: cell line
+  IGROV1: cell line
+treatments:
+  TUT4_KO:
+    knock-down:
+      target gene: TUT4
+      type: CRISPRi
+  TUT7_KO:
+    knock-down:
+      target gene: TUT7
+      type: CRISPRi
+  LIN28A+:
+    overexpression:
+      target gene: LIN28A
+conditions:
+  # DU145:
+  DU145_WT:
+    material: DU145
+    samples:
+      - d1_S7
+      - d2_S8
+      - d3_S7
+      - d4_S8
+  DU145_KO1:
+    material: DU145
+    treatments: TUT4_KO, TUT7_KO
+    samples:
+      - dko11_S9
+      - dko12_S10
+      - dko13_S9
+      - dko14_S10
+  DU145_KO2:
+    material: DU145
+    treatments: TUT4_KO, TUT7_KO
+    samples:
+      - dko21_S11
+      - dko22_S12
+      - dko23_S11
+      - dko24_S12
+  # DU145 with LIN28A:
+  DU145_WT_LIN28A:
+    material: DU145
+    treatments: LIN28A+
+    samples:
+      - a1_S13
+      - a2_S14
+      - a3_S13
+      - a4_S14
+  DU145_KO1_LIN28A:
+    material: DU145
+    treatments: TUT4_KO, TUT7_KO, LIN28A+
+    samples:
+      - ako11_S15
+      - ako12_S16
+      - ako13_S15
+      - ako14_S16
+  DU145_KO2_LIN28A:
+    material: DU145
+    treatments: TUT4_KO, TUT7_KO, LIN28A+
+    samples:
+      - ako21_S17
+      - ako22_S18
+      - ako23_S17
+      - ako24_S18
+  # IGROV1:
+  IGROV1_WT:
+    material: IGROV1
+    samples:
+      - i1_S1
+      - i2_S2
+      - i3_S1
+      - i4_S2
+  IGROV1_KO1:
+    material: IGROV1
+    treatments: TUT4_KO, TUT7_KO
+    samples:
+      - iko11_S3
+      - iko12_S4
+      - iko13_S3
+      - iko14_S4
+  IGROV1_KO2:
+    material: IGROV1
+    treatments: TUT4_KO, TUT7_KO
+    samples:
+      - iko21_S5
+      - iko22_S6
+      - iko23_S5
+      - iko24_S6
+comparisons:
+  # DU145:
+  - treatment: DU145_KO1
+    control: DU145_WT
+  - treatment: DU145_KO2
+    control: DU145_WT
+  # DU145 with LIN28A:
+  - treatment: DU145_KO1_LIN28A
+    control: DU145_WT_LIN28A
+  - treatment: DU145_KO2_LIN28A
+    control: DU145_WT_LIN28A
+  # DU145 with/without LIN28A:
+  - treatment: DU145_WT_LIN28A
+    control: DU145_WT
+  # IGROV1:
+  - treatment: IGROV1_KO1
+    control: IGROV1_WT
+  - treatment: IGROV1_KO2
+    control: IGROV1_WT

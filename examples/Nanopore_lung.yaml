@@ -1,0 +1,76 @@
+experiment:
+  name: Comparison of [redacted] inhibitors in lung cancer cell lines
+  short name: NanoporeLungLines_2021
+  project: [redacted]
+  contact person: MH
+  date: 2021-06-02
+  sequencing: Nanopore SQK-RNA002
+  provider: STORM
+  Dotmatics reference: null
+materials:
+  A549: cell line
+  NCIH1975: cell line
+  CALU6: cell line
+treatments:
+  DMSO:
+    untargeted:
+      time point: 4 h
+  INH1:
+    inhibitor:
+      target gene: [redacted]
+      Dotmatics reference: [redacted]
+      dose: 2 uM
+      time point: 4 h
+  INH2:
+    inhibitor:
+      target gene: [redacted]
+      Dotmatics reference: [redacted]
+      dose: 0.5 uM
+      time point: 4 h
+conditions:
+  A549_INH1:
+    material: A549
+    treatments: INH1
+    samples:
+      - "20210222_A549_4hr_INH1vsINH2/20210218_A549_INH1vsINH2_4hr/INH1_1"
+      - "20210222_A549_4hr_INH1vsINH2/20210218_A549_INH1vsINH2_4hr/INH1_2"
+  A549_INH2:
+    material: A549
+    treatments: INH2
+    samples:
+      - "20210222_A549_4hr_INH1vsINH2/20210218_A549_INH1vsINH2_4hr/INH2_1"
+      - "20210222_A549_4hr_INH1vsINH2/20210218_A549_INH1vsINH2_4hr/INH2_2"
+  NCIH1975_DMSO:
+    material: NCIH1975
+    treatments: DMSO
+    samples:
+      - "20210311_NCI1975_4hr_DMSOvsINH2/20210311_NCI1975_DMSOvsINH2_4hr/DMSO_1"
+      - "20210311_NCI1975_4hr_DMSOvsINH2/20210311_NCI1975_DMSOvsINH2_4hr/DMSO_2"
+  NCIH1975_INH2:
+    material: NCIH1975
+    treatments: INH2
+    samples:
+      - "20210311_NCI1975_4hr_DMSOvsINH2/20210311_NCI1975_DMSOvsINH2_4hr/INH2_1"
+      - "20210311_NCI1975_4hr_DMSOvsINH2/20210311_NCI1975_DMSOvsINH2_4hr/INH2_2"
+  CALU6_INH1:
+    material: NCIH1975
+    treatments: INH1
+    samples:
+      - "20201216_CALU6_4hr_INH1vsINH2/20201216_CALU6_INH1_INH2_4hr/INH1_1"
+      - "20201216_CALU6_4hr_INH1vsINH2/20201216_CALU6_INH1_INH2_4hr/INH1_2"
+  CALU6_INH2:
+    material: NCIH1975
+    treatments: INH2
+    samples:
+      - "20201216_CALU6_4hr_INH1vsINH2/20201216_CALU6_INH1_INH2_4hr/INH2_1"
+      - "20201216_CALU6_4hr_INH1vsINH2/20201216_CALU6_INH1_INH2_4hr/INH2_2"
+comparisons:
+  - treatment: A549_INH2
+    control: A549_INH1
+    path: "20210222_A549_4hr_INH1vsINH2/20210223_20210122_A549_4hr_INH1vsINH2"
+  - treatment: NCIH1975_INH2
+    control: NCIH1975_DMSO
+    path: "20210311_NCI1975_4hr_DMSOvsINH2/20210315_20210308_NCI1975_4hr_DMSO_INH2_ds16000"
+  - treatment: CALU6_INH2
+    control: CALU6_INH1
+    path: "20201216_CALU6_4hr_INH1vsINH2/20210106_20201216_CALU6_4hr_INH1_INH2"

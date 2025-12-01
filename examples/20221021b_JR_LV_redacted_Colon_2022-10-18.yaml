@@ -1,0 +1,218 @@
+experiment:
+  name: Comparison of [redacted] inhibitors on colons of DSS-treated mice
+  short name: LV_redacted_Colon_2022-10-18_Proteomics
+  project: [redacted]
+  contact person: JR
+  date: 2022-10-21
+  sequencing: Thermo QExactive HF
+  Dotmatics reference: 150513
+  species: mouse
+  extra:
+    LC-MS method: 20220110a_nanoflow_2-15-25_250nL_DE15.meth
+materials:
+  Mouse colon: tissue
+treatments:
+  Control:
+    untargeted:
+      time point: 10 d
+  DSS Only:
+    untargeted:
+      time point: 10 d
+  Vehicle:
+    untargeted:
+      concentration: 10 mL kg-1 QDx12 PO
+      time point: 10 d
+  INH1:
+    inhibitor:
+      target gene: [redacted]
+      dose: 30 mg kg-1 QDx12 PO
+      Dotmatics reference: [redacted]
+      time point: 10 d
+  INH2:
+    inhibitor:
+      target gene: [redacted]
+      dose: 30 mg kg-1 QDx12 PO
+      Dotmatics reference: [redacted]
+      time point: 10 d
+  INH3:
+    inhibitor:
+      target gene: [redacted]
+      dose: 30 mg kg-1 QDx12 PO
+      Dotmatics reference: [redacted]
+      time point: 10 d
+  Minocycline:
+    untargeted:
+      concentration: 100 mg kg-1 QDx4 PO
+      time point: 10 d
+conditions:
+  Control:
+    material: Mouse colon
+    treatments: Control
+    samples:
+      Control Mouse 01:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_01.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_02.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_03.raw
+      Control Mouse 02:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_04.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_05.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_06.raw
+      Control Mouse 03:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_07.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_08.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_09.raw
+      Control Mouse 04:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_10.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_11.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_12.raw
+      Control Mouse 05:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_13.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_14.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_15.raw
+  DSS Only:
+    material: Mouse colon
+    treatments: DSS Only
+    samples:
+      DSS Only Mouse 10:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_16.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_17.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_18.raw
+      DSS Only Mouse 11:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_19.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_20.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_21.raw
+      DSS Only Mouse 12:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_22.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_23.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_24.raw
+      DSS Only Mouse 13:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_25.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_26.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_27.raw
+      DSS Only Mouse 14:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_28.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_29.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_30.raw
+  Vehicle:
+    material: Mouse colon
+    treatments: Vehicle
+    samples:
+      Vehicle Mouse 17:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_31.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_32.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_33.raw
+      Vehicle Mouse 18:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_34.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_35.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_36.raw
+      Vehicle Mouse 19:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_37.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_38.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_39.raw
+      Vehicle Mouse 20:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_40.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_41.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_42.raw
+      Vehicle Mouse 22:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_43.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_44.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_45.raw
+  INH1:
+    material: Mouse colon
+    treatments: INH1
+    samples:
+      INH1 Mouse 25:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_46.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_47.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_48.raw
+      INH1 Mouse 26:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_49.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_50.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_51.raw
+      INH1 Mouse 27:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_52.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_53.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_54.raw
+      INH1 Mouse 28:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_55.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_56.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_57.raw
+      INH1 Mouse 29:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_58.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_59.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_60.raw
+  INH2:
+    material: Mouse colon
+    treatments: INH2
+    samples:
+      INH2 Mouse 33:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_61.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_62.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_63.raw
+      INH2 Mouse 34:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_64.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_65.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_66.raw
+      INH2 Mouse 35:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_67.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_68.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_69.raw
+      INH2 Mouse 36:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_70.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_71.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_72.raw
+      INH2 Mouse 37:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_73.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_74.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_75.raw
+  INH3:
+    material: Mouse colon
+    treatments: INH3
+    samples:
+      INH3 Mouse 41:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_76.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_77.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_78.raw
+      INH3 Mouse 42:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_79.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_80.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_81.raw
+      INH3 Mouse 43:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_82.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_83.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_84.raw
+      INH3 Mouse 44:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_85.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_86.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_87.raw
+      INH3 Mouse 45:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_88.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_89.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_90.raw
+  Minocycline:
+    material: Mouse colon
+    treatments: Minocycline
+    samples:
+      Minocycline Mouse 50:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_91.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_92.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_93.raw
+      Minocycline Mouse 51:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_94.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_95.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_96.raw
+      Minocycline Mouse 52:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_97.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_98.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_99.raw
+      Minocycline Mouse 53:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_100.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_101.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_102.raw
+      Minocycline Mouse 54:
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_103.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_104.raw
+      - 20221021b_JR_LV_redacted_Colon_2022-10-18_105.raw
+comparisons:
+  - treatment: Control, DSS Only, Vehicle, INH1, INH2, INH3, Minocycline
+    control: Vehicle
